@@ -1,0 +1,22 @@
+@blogweb_HostAddress = http://localhost:5280
+
+
+###
+GET {{blogweb_HostAddress}}/api/blogs
+Accept: application/json
+
+###
+POST {{blogweb_HostAddress}}/api/blogs
+Content-Type: application/json
+
+{"Name" : "Ali", "Description" : "hafiz"}
+
+###
+PUT {{blogweb_HostAddress}}/api/blogs/5
+Content-Type: application/json
+
+{"Name" : "bisma", "Description" : "hafiza"}
+
+###
+DELETE {{blogweb_HostAddress}}/api/blogs/5
+Content-Type: application/json

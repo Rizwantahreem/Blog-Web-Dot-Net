@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "EWx1e9pLjEQ=",
+  "success": true,
+  "projectFilePath": "D:\\Web\\.net project\\blogweb\\blogweb.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tahreem\\.nuget\\packages\\dapper\\2.1.66\\dapper.2.1.66.nupkg.sha512",
+    "C:\\Users\\tahreem\\.nuget\\packages\\mapster\\7.4.2-pre02\\mapster.7.4.2-pre02.nupkg.sha512",
+    "C:\\Users\\tahreem\\.nuget\\packages\\mapster.core\\1.2.3-pre02\\mapster.core.1.2.3-pre02.nupkg.sha512",
+    "C:\\Users\\tahreem\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.5\\microsoft.aspnetcore.openapi.9.0.5.nupkg.sha512",
+    "C:\\Users\\tahreem\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
